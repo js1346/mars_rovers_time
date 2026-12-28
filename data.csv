@@ -264,3 +264,13 @@ teal,4523,72,25,calm,4
 navy,4521,62,15,calm,0
 navy,4522,62,14,calm,0
 navy,4523,63,14,calm,0
+black,4524,12,162,calm,0
+black,4525,13,162,calm,0
+blue,4524,40,-34,windy,1
+blue,4525,39,-34,windy,0
+orange,4524,33,37,calm,0
+orange,4525,33,36,calm,2
+teal,4524,73,25,calm,0
+teal,4525,73,26,calm,2
+navy,4524,63,15,calm,0
+navy,4525,64,15,calm,0
