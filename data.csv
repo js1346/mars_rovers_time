@@ -1,1 +1,51 @@
 rover_color,day,x,y,weather,finding
+black,4455,17,162,dust storm,0
+black,4456,17,161,dust storm,0
+black,4457,18,161,dust storm,0
+black,4458,19,161,dust storm,4
+black,4459,19,160,dust storm,0
+black,4460,18,160,dust storm,0
+black,4461,18,161,dust storm,3
+black,4462,17,161,dust storm,4
+black,4463,17,162,dust storm,0
+black,4464,18,162,dust storm,0
+blue,4455,46,-27,calm,0
+blue,4456,47,-27,calm,0
+blue,4457,47,-26,calm,0
+blue,4458,47,-25,calm,0
+blue,4459,47,-24,windy,2
+blue,4460,46,-24,windy,0
+blue,4461,46,-23,windy,3
+blue,4462,46,-24,calm,2
+blue,4463,46,-25,calm,3
+blue,4464,45,-25,calm,2
+orange,4455,44,47,calm,0
+orange,4456,44,46,calm,0
+orange,4457,45,46,calm,2
+orange,4458,45,45,calm,0
+orange,4459,46,45,calm,0
+orange,4460,46,46,calm,0
+orange,4461,45,46,calm,2
+orange,4462,44,46,calm,0
+orange,4463,43,46,calm,2
+orange,4464,42,46,windy,1
+teal,4455,66,25,calm,2
+teal,4456,66,24,calm,2
+teal,4457,67,24,calm,0
+teal,4458,67,23,windy,0
+teal,4459,67,22,windy,2
+teal,4460,66,22,windy,2
+teal,4461,66,23,windy,1
+teal,4462,66,24,calm,2
+teal,4463,67,24,windy,0
+teal,4464,67,25,calm,0
+navy,4455,63,20,calm,0
+navy,4456,63,21,calm,2
+navy,4457,64,21,windy,3
+navy,4458,64,20,windy,1
+navy,4459,64,19,windy,0
+navy,4460,65,19,windy,2
+navy,4461,66,19,windy,2
+navy,4462,66,20,calm,1
+navy,4463,66,21,windy,1
+navy,4464,67,21,calm,0
