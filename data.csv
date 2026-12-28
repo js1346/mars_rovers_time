@@ -449,3 +449,18 @@ teal,4559,72,25,calm,0
 teal,4560,73,25,calm,0
 navy,4559,67,14,calm,0
 navy,4560,66,14,calm,4
+black,4561,5,156,dust storm,0
+black,4562,5,155,dust storm,0
+black,4563,5,154,dust storm,1
+blue,4561,34,-35,calm,4
+blue,4562,33,-35,calm,0
+blue,4563,32,-35,calm,0
+orange,4561,32,35,calm,0
+orange,4562,32,34,calm,2
+orange,4563,33,34,calm,4
+teal,4561,73,24,calm,2
+teal,4562,74,24,calm,1
+teal,4563,74,25,calm,2
+navy,4561,65,14,calm,1
+navy,4562,65,15,calm,0
+navy,4563,66,15,calm,2
