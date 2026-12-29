@@ -864,3 +864,13 @@ teal,4643,76,31,windy,0
 navy,4641,64,11,windy,0
 navy,4642,64,10,windy,0
 navy,4643,65,10,calm,2
+black,4644,10,170,windy,2
+black,4645,10,169,windy,0
+blue,4644,40,-44,windy,3
+blue,4645,39,-44,windy,1
+orange,4644,35,33,calm,0
+orange,4645,35,32,calm,0
+teal,4644,77,31,windy,0
+teal,4645,78,31,windy,0
+navy,4644,65,9,calm,2
+navy,4645,66,9,calm,0
