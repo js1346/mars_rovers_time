@@ -2114,3 +2114,13 @@ teal,4893,109,38,calm,0
 navy,4891,103,6,windy,4
 navy,4892,102,6,windy,0
 navy,4893,102,5,dust storm,0
+black,4894,29,171,dust storm,0
+black,4895,28,171,dust storm,0
+blue,4894,42,-42,calm,0
+blue,4895,41,-42,calm,0
+orange,4894,41,21,windy,0
+orange,4895,41,22,dust storm,2
+teal,4894,108,38,calm,0
+teal,4895,107,38,windy,2
+navy,4894,103,5,windy,0
+navy,4895,103,6,dust storm,0
