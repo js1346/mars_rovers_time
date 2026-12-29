@@ -2064,3 +2064,13 @@ navy,4880,102,8,windy,0
 navy,4881,101,8,windy,4
 navy,4882,101,9,windy,4
 navy,4883,101,10,windy,0
+black,4884,27,165,dust storm,0
+black,4885,27,166,dust storm,2
+blue,4884,42,-38,calm,0
+blue,4885,42,-39,calm,4
+orange,4884,36,20,dust storm,4
+orange,4885,37,20,dust storm,0
+teal,4884,105,37,calm,2
+teal,4885,106,37,calm,0
+navy,4884,102,10,windy,0
+navy,4885,102,9,windy,1
