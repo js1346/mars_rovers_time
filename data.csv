@@ -1764,3 +1764,13 @@ teal,4823,99,44,windy,1
 navy,4821,95,2,dust storm,2
 navy,4822,94,2,windy,0
 navy,4823,94,1,windy,1
+black,4824,7,151,dust storm,0
+black,4825,7,152,windy,2
+blue,4824,47,-39,windy,0
+blue,4825,48,-39,windy,0
+orange,4824,31,25,dust storm,0
+orange,4825,32,25,windy,3
+teal,4824,99,43,windy,0
+teal,4825,100,43,windy,2
+navy,4824,95,1,windy,0
+navy,4825,95,0,calm,2
