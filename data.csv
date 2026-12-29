@@ -2739,3 +2739,13 @@ teal,5018,97,27,windy,2
 navy,5016,94,20,windy,0
 navy,5017,94,19,windy,4
 navy,5018,93,19,windy,0
+black,5019,40,177,calm,0
+black,5020,40,178,windy,1
+blue,5019,51,-44,calm,0
+blue,5020,51,-45,calm,1
+orange,5019,52,-3,windy,0
+orange,5020,52,-4,windy,3
+teal,5019,97,26,dust storm,0
+teal,5020,97,25,dust storm,0
+navy,5019,93,20,dust storm,3
+navy,5020,92,20,dust storm,0
