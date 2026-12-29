@@ -1749,3 +1749,18 @@ teal,4819,99,44,dust storm,1
 teal,4820,99,45,dust storm,0
 navy,4819,96,1,dust storm,0
 navy,4820,95,1,dust storm,0
+black,4821,8,149,windy,2
+black,4822,8,150,windy,4
+black,4823,8,151,windy,0
+blue,4821,46,-37,windy,0
+blue,4822,46,-38,windy,0
+blue,4823,46,-39,windy,1
+orange,4821,29,24,dust storm,2
+orange,4822,29,25,dust storm,1
+orange,4823,30,25,dust storm,4
+teal,4821,98,45,windy,2
+teal,4822,98,44,windy,0
+teal,4823,99,44,windy,1
+navy,4821,95,2,dust storm,2
+navy,4822,94,2,windy,0
+navy,4823,94,1,windy,1
