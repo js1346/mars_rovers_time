@@ -3764,3 +3764,13 @@ teal,5223,105,32,calm,4
 navy,5221,79,18,calm,1
 navy,5222,78,18,calm,0
 navy,5223,78,17,calm,0
+black,5224,65,193,calm,2
+black,5225,65,192,windy,0
+blue,5224,34,-56,dust storm,2
+blue,5225,34,-55,windy,4
+orange,5224,65,13,calm,0
+orange,5225,66,13,calm,0
+teal,5224,105,31,calm,4
+teal,5225,106,31,calm,1
+navy,5224,77,17,calm,0
+navy,5225,77,16,calm,0
