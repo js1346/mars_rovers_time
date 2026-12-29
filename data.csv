@@ -2014,3 +2014,13 @@ teal,4873,104,39,calm,2
 navy,4871,99,6,windy,0
 navy,4872,100,6,windy,0
 navy,4873,101,6,windy,3
+black,4874,26,160,windy,0
+black,4875,27,160,dust storm,0
+blue,4874,47,-35,dust storm,0
+blue,4875,46,-35,dust storm,1
+orange,4874,37,19,dust storm,3
+orange,4875,37,18,dust storm,3
+teal,4874,105,39,windy,0
+teal,4875,105,38,windy,2
+navy,4874,101,7,windy,0
+navy,4875,102,7,windy,0
