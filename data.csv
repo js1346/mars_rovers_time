@@ -3839,3 +3839,13 @@ teal,5237,107,34,calm,3
 teal,5238,106,34,calm,0
 navy,5237,77,14,calm,0
 navy,5238,78,14,windy,0
+black,5239,68,189,calm,0
+black,5240,69,189,calm,2
+blue,5239,40,-53,windy,3
+blue,5240,40,-52,windy,0
+orange,5239,62,7,windy,2
+orange,5240,62,6,windy,0
+teal,5239,106,35,windy,0
+teal,5240,105,35,windy,0
+navy,5239,78,13,windy,2
+navy,5240,77,13,windy,0
