@@ -3214,3 +3214,13 @@ teal,5113,108,19,windy,3
 navy,5111,83,20,windy,0
 navy,5112,83,19,windy,0
 navy,5113,82,19,windy,1
+black,5114,64,180,windy,0
+black,5115,63,180,windy,0
+blue,5114,47,-43,dust storm,1
+blue,5115,48,-43,dust storm,0
+orange,5114,69,5,windy,0
+orange,5115,69,6,windy,1
+teal,5114,108,18,dust storm,0
+teal,5115,108,17,dust storm,0
+navy,5114,82,20,windy,3
+navy,5115,83,20,windy,4
