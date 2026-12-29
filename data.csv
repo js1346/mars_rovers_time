@@ -664,3 +664,28 @@ teal,4603,77,24,calm,4
 navy,4601,60,11,calm,1
 navy,4602,60,12,calm,2
 navy,4603,59,12,calm,2
+black,4604,18,154,dust storm,0
+black,4605,19,154,dust storm,0
+black,4606,19,153,windy,2
+black,4607,18,153,windy,0
+black,4608,17,153,windy,4
+blue,4604,47,-43,calm,4
+blue,4605,48,-43,calm,0
+blue,4606,49,-43,calm,1
+blue,4607,48,-43,calm,2
+blue,4608,48,-44,calm,1
+orange,4604,26,34,calm,2
+orange,4605,26,35,calm,0
+orange,4606,27,35,calm,4
+orange,4607,27,34,calm,2
+orange,4608,26,34,calm,0
+teal,4604,78,24,calm,1
+teal,4605,78,25,calm,0
+teal,4606,77,25,calm,0
+teal,4607,77,24,calm,4
+teal,4608,78,24,calm,1
+navy,4604,59,11,calm,0
+navy,4605,60,11,calm,1
+navy,4606,60,12,calm,0
+navy,4607,61,12,calm,2
+navy,4608,61,13,calm,4
