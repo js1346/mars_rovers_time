@@ -2814,3 +2814,13 @@ teal,5033,98,23,dust storm,0
 navy,5031,93,22,windy,2
 navy,5032,93,21,windy,3
 navy,5033,92,21,dust storm,0
+black,5034,38,176,calm,1
+black,5035,38,175,calm,0
+blue,5034,55,-49,calm,0
+blue,5035,55,-48,calm,2
+orange,5034,57,1,windy,3
+orange,5035,58,1,windy,4
+teal,5034,98,22,dust storm,2
+teal,5035,97,22,dust storm,0
+navy,5034,91,21,dust storm,1
+navy,5035,91,22,dust storm,0
