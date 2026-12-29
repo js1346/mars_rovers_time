@@ -3989,3 +3989,13 @@ teal,5268,111,43,dust storm,3
 navy,5266,71,7,dust storm,4
 navy,5267,72,7,dust storm,3
 navy,5268,73,7,dust storm,3
+black,5269,71,188,windy,0
+black,5270,72,188,windy,0
+blue,5269,47,-54,dust storm,1
+blue,5270,48,-54,dust storm,3
+orange,5269,70,3,dust storm,3
+orange,5270,69,3,dust storm,1
+teal,5269,112,43,dust storm,2
+teal,5270,112,44,windy,1
+navy,5269,74,7,dust storm,0
+navy,5270,74,6,dust storm,0
