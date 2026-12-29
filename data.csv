@@ -1664,3 +1664,13 @@ teal,4803,99,46,dust storm,0
 navy,4801,90,-1,dust storm,0
 navy,4802,90,0,dust storm,4
 navy,4803,90,1,dust storm,0
+black,4804,13,153,calm,0
+black,4805,13,152,windy,0
+blue,4804,46,-36,dust storm,0
+blue,4805,47,-36,dust storm,0
+orange,4804,30,30,dust storm,0
+orange,4805,31,30,dust storm,4
+teal,4804,100,46,dust storm,0
+teal,4805,100,47,dust storm,0
+navy,4804,91,1,dust storm,0
+navy,4805,92,1,dust storm,3
