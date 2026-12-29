@@ -689,3 +689,13 @@ navy,4605,60,11,calm,1
 navy,4606,60,12,calm,0
 navy,4607,61,12,calm,2
 navy,4608,61,13,calm,4
+black,4609,17,154,windy,2
+black,4610,17,155,windy,0
+blue,4609,47,-44,calm,0
+blue,4610,47,-43,calm,4
+orange,4609,26,33,calm,0
+orange,4610,27,33,calm,0
+teal,4609,78,25,calm,0
+teal,4610,78,26,windy,0
+navy,4609,62,13,calm,2
+navy,4610,62,12,windy,3
