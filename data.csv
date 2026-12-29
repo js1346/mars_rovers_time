@@ -4039,3 +4039,13 @@ teal,5278,116,44,windy,0
 navy,5276,76,8,dust storm,2
 navy,5277,77,8,dust storm,4
 navy,5278,77,9,dust storm,0
+black,5279,73,186,windy,2
+black,5280,73,185,calm,1
+blue,5279,49,-54,dust storm,0
+blue,5280,48,-54,windy,0
+orange,5279,67,4,dust storm,2
+orange,5280,66,4,dust storm,0
+teal,5279,117,44,windy,4
+teal,5280,118,44,windy,2
+navy,5279,78,9,dust storm,3
+navy,5280,79,9,dust storm,1
