@@ -4089,3 +4089,13 @@ teal,5288,116,46,calm,0
 navy,5286,78,6,windy,0
 navy,5287,77,6,windy,1
 navy,5288,76,6,windy,0
+black,5289,67,186,windy,3
+black,5290,67,187,calm,0
+blue,5289,49,-50,windy,0
+blue,5290,49,-49,calm,3
+orange,5289,63,0,windy,2
+orange,5290,64,0,windy,2
+teal,5289,116,45,calm,0
+teal,5290,117,45,calm,4
+navy,5289,76,5,windy,0
+navy,5290,75,5,windy,1
