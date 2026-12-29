@@ -2399,3 +2399,18 @@ teal,4949,96,27,calm,0
 teal,4950,96,28,calm,2
 navy,4949,90,11,calm,0
 navy,4950,90,12,calm,0
+black,4951,34,175,dust storm,4
+black,4952,34,176,windy,2
+black,4953,34,177,windy,0
+blue,4951,46,-49,windy,0
+blue,4952,46,-48,windy,2
+blue,4953,46,-47,windy,0
+orange,4951,51,16,calm,0
+orange,4952,51,15,windy,4
+orange,4953,51,14,calm,0
+teal,4951,95,28,calm,0
+teal,4952,95,29,calm,0
+teal,4953,95,30,calm,0
+navy,4951,89,12,calm,1
+navy,4952,89,13,windy,0
+navy,4953,88,13,calm,0
