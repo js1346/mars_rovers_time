@@ -3289,3 +3289,13 @@ teal,5128,111,15,dust storm,3
 navy,5126,83,19,windy,3
 navy,5127,84,19,calm,1
 navy,5128,84,20,windy,1
+black,5129,64,183,calm,3
+black,5130,64,184,windy,0
+blue,5129,47,-42,dust storm,2
+blue,5130,48,-42,dust storm,1
+orange,5129,67,8,windy,3
+orange,5130,67,9,windy,0
+teal,5129,111,16,windy,0
+teal,5130,110,16,windy,1
+navy,5129,83,20,calm,0
+navy,5130,83,19,calm,2
