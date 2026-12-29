@@ -3014,3 +3014,13 @@ teal,5073,105,20,calm,0
 navy,5071,91,20,calm,0
 navy,5072,90,20,calm,0
 navy,5073,90,19,calm,0
+black,5074,49,169,windy,0
+black,5075,50,169,windy,0
+blue,5074,58,-46,dust storm,0
+blue,5075,58,-47,windy,3
+orange,5074,71,5,calm,1
+orange,5075,70,5,calm,0
+teal,5074,106,20,calm,0
+teal,5075,106,21,calm,0
+navy,5074,89,19,calm,0
+navy,5075,89,18,calm,0
