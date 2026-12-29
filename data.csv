@@ -1389,3 +1389,13 @@ teal,4748,93,53,dust storm,0
 navy,4746,78,12,dust storm,0
 navy,4747,78,11,dust storm,0
 navy,4748,79,11,dust storm,1
+black,4749,22,161,calm,0
+black,4750,22,162,calm,0
+blue,4749,52,-47,dust storm,1
+blue,4750,52,-46,dust storm,4
+orange,4749,29,30,dust storm,4
+orange,4750,28,30,dust storm,0
+teal,4749,94,53,dust storm,2
+teal,4750,94,54,dust storm,1
+navy,4749,79,12,dust storm,1
+navy,4750,80,12,dust storm,2
