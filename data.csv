@@ -1989,3 +1989,13 @@ teal,4868,104,40,calm,4
 navy,4866,98,4,windy,4
 navy,4867,97,4,windy,2
 navy,4868,97,5,windy,0
+black,4869,25,162,windy,0
+black,4870,25,161,windy,0
+blue,4869,46,-37,dust storm,2
+blue,4870,47,-37,dust storm,0
+orange,4869,37,16,dust storm,0
+orange,4870,37,17,dust storm,1
+teal,4869,104,41,calm,0
+teal,4870,103,41,calm,1
+navy,4869,98,5,windy,0
+navy,4870,98,6,windy,0
