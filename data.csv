@@ -5954,3 +5954,13 @@ teal,5661,118,73,calm,0
 navy,5659,105,-10,calm,2
 navy,5660,105,-11,calm,2
 navy,5661,104,-11,calm,0
+black,5662,74,172,calm,1
+black,5663,74,173,calm,2
+blue,5662,63,-47,calm,2
+blue,5663,64,-47,calm,0
+orange,5662,69,-27,calm,4
+orange,5663,68,-27,windy,4
+teal,5662,118,74,calm,0
+teal,5663,117,74,calm,3
+navy,5662,103,-11,calm,1
+navy,5663,103,-10,windy,4
