@@ -4639,3 +4639,13 @@ teal,5398,114,38,windy,0
 navy,5396,90,-2,calm,0
 navy,5397,90,-3,calm,0
 navy,5398,90,-4,windy,0
+black,5399,64,183,windy,3
+black,5400,64,182,windy,0
+blue,5399,59,-60,dust storm,0
+blue,5400,59,-61,dust storm,2
+orange,5399,58,7,windy,0
+orange,5400,57,7,windy,0
+teal,5399,115,38,windy,0
+teal,5400,116,38,windy,3
+navy,5399,90,-5,windy,0
+navy,5400,90,-6,windy,1
