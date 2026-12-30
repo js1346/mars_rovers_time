@@ -6164,3 +6164,13 @@ teal,5703,120,77,calm,0
 navy,5701,102,-5,calm,0
 navy,5702,101,-5,calm,0
 navy,5703,101,-6,calm,0
+black,5704,72,174,calm,0
+black,5705,72,175,windy,1
+blue,5704,70,-52,dust storm,3
+blue,5705,71,-52,dust storm,0
+orange,5704,79,-15,calm,4
+orange,5705,79,-16,calm,0
+teal,5704,121,77,calm,2
+teal,5705,121,78,calm,4
+navy,5704,102,-6,calm,0
+navy,5705,102,-5,calm,0
