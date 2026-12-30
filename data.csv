@@ -7339,3 +7339,13 @@ teal,5938,119,85,windy,0
 navy,5936,76,-2,windy,2
 navy,5937,75,-2,dust storm,0
 navy,5938,75,-1,dust storm,4
+black,5939,77,180,calm,3
+black,5940,77,181,calm,0
+blue,5939,57,-44,dust storm,0
+blue,5940,56,-44,dust storm,0
+orange,5939,78,15,dust storm,3
+orange,5940,79,15,dust storm,0
+teal,5939,120,85,windy,2
+teal,5940,120,86,windy,4
+navy,5939,75,0,dust storm,0
+navy,5940,75,1,dust storm,1
