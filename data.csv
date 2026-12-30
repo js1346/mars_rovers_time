@@ -4529,3 +4529,13 @@ teal,5376,112,36,windy,2
 navy,5374,93,-3,dust storm,0
 navy,5375,92,-3,dust storm,3
 navy,5376,92,-4,dust storm,0
+black,5377,61,190,calm,3
+black,5378,60,190,calm,4
+blue,5377,56,-55,dust storm,3
+blue,5378,57,-55,dust storm,3
+orange,5377,60,5,dust storm,0
+orange,5378,61,5,dust storm,0
+teal,5377,113,36,calm,0
+teal,5378,113,37,calm,4
+navy,5377,92,-5,dust storm,0
+navy,5378,91,-5,dust storm,0
