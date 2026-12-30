@@ -4714,3 +4714,13 @@ teal,5413,118,37,windy,1
 navy,5411,90,-5,dust storm,0
 navy,5412,90,-4,dust storm,1
 navy,5413,90,-3,windy,0
+black,5414,67,189,windy,3
+black,5415,68,189,windy,0
+blue,5414,62,-62,dust storm,1
+blue,5415,62,-63,dust storm,4
+orange,5414,58,4,dust storm,1
+orange,5415,58,3,dust storm,0
+teal,5414,118,36,windy,0
+teal,5415,117,36,windy,1
+navy,5414,91,-3,dust storm,2
+navy,5415,91,-4,dust storm,3
