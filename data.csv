@@ -6749,3 +6749,18 @@ teal,5819,111,72,dust storm,0
 teal,5820,110,72,dust storm,4
 navy,5819,92,-5,windy,3
 navy,5820,92,-6,windy,0
+black,5821,77,172,dust storm,0
+black,5822,76,172,dust storm,3
+black,5823,76,171,dust storm,0
+blue,5821,63,-58,dust storm,3
+blue,5822,63,-59,dust storm,3
+blue,5823,64,-59,dust storm,2
+orange,5821,83,2,windy,1
+orange,5822,83,1,windy,1
+orange,5823,82,1,windy,2
+teal,5821,110,73,dust storm,0
+teal,5822,109,73,dust storm,1
+teal,5823,109,74,windy,2
+navy,5821,92,-7,windy,0
+navy,5822,91,-7,windy,2
+navy,5823,91,-6,windy,0
