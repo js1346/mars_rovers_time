@@ -5364,3 +5364,13 @@ teal,5543,114,65,windy,0
 navy,5541,101,-8,calm,4
 navy,5542,100,-8,calm,0
 navy,5543,100,-9,calm,0
+black,5544,77,187,windy,2
+black,5545,76,187,windy,0
+blue,5544,64,-60,dust storm,0
+blue,5545,64,-61,dust storm,3
+orange,5544,58,-6,calm,0
+orange,5545,59,-6,calm,0
+teal,5544,114,66,windy,2
+teal,5545,113,66,dust storm,4
+navy,5544,100,-10,calm,0
+navy,5545,101,-10,calm,2
