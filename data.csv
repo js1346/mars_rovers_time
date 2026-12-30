@@ -5764,3 +5764,13 @@ teal,5623,116,73,windy,1
 navy,5621,105,-12,windy,0
 navy,5622,104,-12,windy,2
 navy,5623,104,-11,dust storm,0
+black,5624,75,181,calm,0
+black,5625,76,181,windy,3
+blue,5624,60,-50,dust storm,1
+blue,5625,60,-49,dust storm,0
+orange,5624,61,-19,dust storm,2
+orange,5625,62,-19,windy,0
+teal,5624,116,74,calm,0
+teal,5625,117,74,calm,0
+navy,5624,103,-11,dust storm,1
+navy,5625,102,-11,windy,4
