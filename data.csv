@@ -6014,3 +6014,13 @@ teal,5673,118,71,calm,0
 navy,5671,105,-10,dust storm,3
 navy,5672,105,-9,dust storm,0
 navy,5673,105,-8,dust storm,0
+black,5674,69,175,calm,2
+black,5675,70,175,windy,0
+blue,5674,69,-49,dust storm,0
+blue,5675,69,-48,dust storm,2
+orange,5674,69,-23,dust storm,0
+orange,5675,70,-23,windy,0
+teal,5674,118,72,calm,4
+teal,5675,119,72,calm,0
+navy,5674,104,-8,dust storm,0
+navy,5675,104,-7,dust storm,2
