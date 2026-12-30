@@ -5489,3 +5489,18 @@ teal,5568,114,64,windy,1
 navy,5566,98,-16,windy,3
 navy,5567,98,-17,windy,0
 navy,5568,99,-17,calm,0
+black,5569,78,181,calm,0
+black,5570,78,182,calm,2
+black,5571,77,182,calm,2
+blue,5569,64,-59,windy,0
+blue,5570,63,-59,windy,0
+blue,5571,63,-58,windy,0
+orange,5569,60,-5,windy,0
+orange,5570,60,-6,windy,0
+orange,5571,60,-7,windy,0
+teal,5569,115,64,windy,0
+teal,5570,115,65,windy,2
+teal,5571,115,66,dust storm,0
+navy,5569,99,-16,windy,4
+navy,5570,100,-16,windy,3
+navy,5571,100,-15,windy,2
