@@ -6174,3 +6174,18 @@ teal,5704,121,77,calm,2
 teal,5705,121,78,calm,4
 navy,5704,102,-6,calm,0
 navy,5705,102,-5,calm,0
+black,5706,72,176,windy,0
+black,5707,71,176,windy,0
+black,5708,71,175,windy,1
+blue,5706,71,-51,dust storm,2
+blue,5707,70,-51,dust storm,0
+blue,5708,69,-51,dust storm,1
+orange,5706,80,-16,calm,3
+orange,5707,81,-16,calm,0
+orange,5708,82,-16,windy,0
+teal,5706,120,78,calm,2
+teal,5707,120,77,calm,0
+teal,5708,121,77,calm,0
+navy,5706,101,-5,calm,0
+navy,5707,101,-6,calm,0
+navy,5708,102,-6,windy,2
