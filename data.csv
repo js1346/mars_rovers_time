@@ -5264,3 +5264,13 @@ teal,5523,111,58,windy,2
 navy,5521,101,-6,calm,1
 navy,5522,100,-6,calm,0
 navy,5523,99,-6,calm,1
+black,5524,76,190,windy,4
+black,5525,75,190,windy,4
+blue,5524,66,-58,calm,1
+blue,5525,67,-58,calm,3
+orange,5524,55,-3,calm,0
+orange,5525,56,-3,calm,4
+teal,5524,111,59,windy,1
+teal,5525,110,59,windy,0
+navy,5524,99,-7,calm,0
+navy,5525,100,-7,calm,0
