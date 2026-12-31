@@ -10139,3 +10139,13 @@ teal,6498,100,110,dust storm,1
 navy,6496,85,-5,calm,2
 navy,6497,85,-6,calm,2
 navy,6498,86,-6,calm,0
+black,6499,38,193,dust storm,0
+black,6500,37,193,dust storm,2
+blue,6499,49,-46,calm,0
+blue,6500,50,-46,windy,0
+orange,6499,88,5,calm,0
+orange,6500,87,5,calm,0
+teal,6499,100,111,dust storm,2
+teal,6500,99,111,dust storm,0
+navy,6499,87,-6,calm,4
+navy,6500,87,-5,calm,4
