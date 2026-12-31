@@ -9189,3 +9189,13 @@ teal,6308,103,97,windy,3
 navy,6306,72,4,windy,0
 navy,6307,71,4,windy,3
 navy,6308,71,3,windy,1
+black,6309,34,187,windy,0
+black,6310,34,186,calm,2
+blue,6309,82,-45,calm,0
+blue,6310,82,-44,calm,0
+orange,6309,79,10,windy,0
+orange,6310,79,11,windy,0
+teal,6309,103,96,windy,4
+teal,6310,103,95,windy,0
+navy,6309,71,2,windy,3
+navy,6310,71,1,windy,3
