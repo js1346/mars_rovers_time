@@ -10429,3 +10429,28 @@ blue,6556,57,-41,calm,2
 orange,6556,87,-5,calm,0
 teal,6556,100,108,dust storm,0
 navy,6556,87,-5,calm,0
+black,6557,30,193,calm,4
+black,6558,30,192,calm,4
+black,6559,31,192,calm,0
+black,6560,32,192,calm,0
+black,6561,32,191,calm,1
+blue,6557,56,-41,calm,3
+blue,6558,55,-41,calm,0
+blue,6559,55,-40,calm,4
+blue,6560,54,-40,calm,0
+blue,6561,53,-40,calm,0
+orange,6557,87,-6,calm,0
+orange,6558,88,-6,calm,4
+orange,6559,88,-5,windy,4
+orange,6560,89,-5,windy,2
+orange,6561,89,-6,calm,1
+teal,6557,100,109,dust storm,1
+teal,6558,99,109,dust storm,1
+teal,6559,99,108,dust storm,0
+teal,6560,100,108,dust storm,0
+teal,6561,100,109,dust storm,1
+navy,6557,87,-6,calm,2
+navy,6558,88,-6,calm,4
+navy,6559,89,-6,windy,4
+navy,6560,89,-7,windy,1
+navy,6561,90,-7,calm,4
