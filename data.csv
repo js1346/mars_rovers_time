@@ -10464,3 +10464,13 @@ teal,6562,99,109,dust storm,1
 teal,6563,99,108,windy,0
 navy,6562,90,-6,calm,0
 navy,6563,89,-6,windy,0
+black,6564,33,189,calm,0
+black,6565,33,190,calm,0
+blue,6564,53,-41,calm,1
+blue,6565,53,-40,calm,0
+orange,6564,89,-5,windy,1
+orange,6565,89,-6,windy,1
+teal,6564,98,108,windy,0
+teal,6565,98,109,dust storm,2
+navy,6564,89,-7,windy,1
+navy,6565,90,-7,windy,4
