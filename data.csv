@@ -11089,3 +11089,13 @@ teal,6688,93,147,calm,2
 navy,6686,90,10,windy,0
 navy,6687,89,10,windy,0
 navy,6688,89,11,windy,0
+black,6689,46,183,calm,0
+black,6690,47,183,windy,4
+blue,6689,48,-55,calm,0
+blue,6690,49,-55,calm,0
+orange,6689,93,4,windy,0
+orange,6690,92,4,calm,1
+teal,6689,92,147,calm,0
+teal,6690,91,147,calm,0
+navy,6689,89,12,windy,2
+navy,6690,88,12,windy,0
