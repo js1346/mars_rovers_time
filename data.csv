@@ -7939,3 +7939,13 @@ teal,6058,109,107,calm,3
 navy,6056,81,5,calm,0
 navy,6057,81,4,calm,0
 navy,6058,82,4,calm,2
+black,6059,61,166,calm,0
+black,6060,60,166,calm,0
+blue,6059,55,-54,calm,3
+blue,6060,54,-54,calm,0
+orange,6059,77,28,calm,1
+orange,6060,77,27,windy,0
+teal,6059,108,107,calm,0
+teal,6060,108,108,windy,2
+navy,6059,82,3,calm,2
+navy,6060,82,2,calm,0
