@@ -7864,3 +7864,13 @@ teal,6043,112,103,windy,0
 navy,6041,81,0,windy,0
 navy,6042,81,1,windy,2
 navy,6043,80,1,windy,0
+black,6044,60,158,windy,0
+black,6045,61,158,windy,1
+blue,6044,55,-49,windy,4
+blue,6045,54,-49,windy,0
+orange,6044,78,24,windy,1
+orange,6045,78,25,windy,0
+teal,6044,111,103,windy,4
+teal,6045,111,104,windy,3
+navy,6044,80,2,windy,2
+navy,6045,81,2,windy,0
