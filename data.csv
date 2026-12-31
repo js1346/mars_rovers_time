@@ -10314,3 +10314,13 @@ teal,6533,101,102,windy,2
 navy,6531,85,-6,calm,2
 navy,6532,86,-6,windy,0
 navy,6533,86,-5,calm,4
+black,6534,37,195,windy,0
+black,6535,36,195,windy,2
+blue,6534,55,-39,calm,3
+blue,6535,55,-38,calm,0
+orange,6534,91,-1,calm,0
+orange,6535,90,-1,calm,2
+teal,6534,100,102,windy,2
+teal,6535,100,103,windy,2
+navy,6534,85,-5,calm,1
+navy,6535,85,-6,calm,2
