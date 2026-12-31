@@ -9864,3 +9864,13 @@ teal,6443,113,106,dust storm,0
 navy,6441,82,1,windy,0
 navy,6442,81,1,windy,0
 navy,6443,81,2,windy,0
+black,6444,28,186,windy,3
+black,6445,27,186,calm,4
+blue,6444,54,-40,dust storm,3
+blue,6445,53,-40,dust storm,0
+orange,6444,76,2,windy,0
+orange,6445,76,1,dust storm,4
+teal,6444,112,106,windy,1
+teal,6445,112,107,windy,3
+navy,6444,82,2,windy,0
+navy,6445,83,2,dust storm,2
