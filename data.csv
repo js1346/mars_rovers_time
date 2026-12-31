@@ -9264,3 +9264,13 @@ teal,6323,108,91,windy,0
 navy,6321,70,1,calm,0
 navy,6322,70,0,calm,2
 navy,6323,71,0,calm,0
+black,6324,33,187,windy,2
+black,6325,34,187,windy,0
+blue,6324,76,-44,windy,0
+blue,6325,76,-45,windy,0
+orange,6324,75,9,calm,0
+orange,6325,75,10,calm,0
+teal,6324,109,91,windy,0
+teal,6325,109,92,windy,0
+navy,6324,71,1,calm,0
+navy,6325,72,1,calm,0
