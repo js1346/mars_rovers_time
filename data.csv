@@ -9064,3 +9064,13 @@ teal,6283,106,93,calm,2
 navy,6281,74,5,windy,2
 navy,6282,73,5,windy,0
 navy,6283,73,6,windy,0
+black,6284,38,188,calm,0
+black,6285,39,188,calm,0
+blue,6284,79,-47,calm,1
+blue,6285,80,-47,calm,0
+orange,6284,76,14,windy,2
+orange,6285,77,14,windy,0
+teal,6284,106,94,calm,0
+teal,6285,107,94,windy,0
+navy,6284,73,7,windy,4
+navy,6285,74,7,windy,0
