@@ -9629,3 +9629,13 @@ teal,6396,118,98,dust storm,3
 navy,6394,83,9,windy,2
 navy,6395,82,9,windy,0
 navy,6396,82,8,windy,0
+black,6397,23,182,dust storm,0
+black,6398,24,182,dust storm,4
+blue,6397,67,-40,windy,2
+blue,6398,67,-39,windy,1
+orange,6397,70,11,windy,0
+orange,6398,71,11,windy,0
+teal,6397,119,98,windy,0
+teal,6398,119,99,windy,2
+navy,6397,82,7,windy,0
+navy,6398,83,7,windy,0
