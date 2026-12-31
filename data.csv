@@ -10264,3 +10264,13 @@ teal,6523,102,107,dust storm,0
 navy,6521,86,-5,calm,4
 navy,6522,85,-5,windy,1
 navy,6523,85,-4,windy,2
+black,6524,39,195,dust storm,1
+black,6525,39,194,dust storm,3
+blue,6524,52,-40,calm,1
+blue,6525,51,-40,calm,0
+orange,6524,91,3,windy,3
+orange,6525,90,3,windy,0
+teal,6524,101,107,dust storm,0
+teal,6525,100,107,dust storm,0
+navy,6524,84,-4,windy,4
+navy,6525,84,-5,windy,0
