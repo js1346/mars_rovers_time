@@ -10599,3 +10599,18 @@ teal,6589,103,116,windy,0
 teal,6590,103,117,dust storm,1
 navy,6589,86,1,dust storm,4
 navy,6590,87,1,dust storm,2
+black,6591,38,189,dust storm,0
+black,6592,39,189,windy,0
+black,6593,39,188,windy,0
+blue,6591,48,-43,windy,2
+blue,6592,48,-44,calm,1
+blue,6593,47,-44,calm,0
+orange,6591,90,-5,dust storm,0
+orange,6592,90,-4,dust storm,1
+orange,6593,91,-4,dust storm,0
+teal,6591,103,118,dust storm,2
+teal,6592,103,119,windy,0
+teal,6593,103,120,windy,4
+navy,6591,87,2,dust storm,0
+navy,6592,88,2,dust storm,3
+navy,6593,88,1,dust storm,0
