@@ -8764,3 +8764,13 @@ teal,6223,111,106,windy,0
 navy,6221,81,4,windy,0
 navy,6222,81,5,windy,2
 navy,6223,80,5,windy,0
+black,6224,43,173,dust storm,0
+black,6225,44,173,dust storm,1
+blue,6224,70,-52,calm,3
+blue,6225,70,-51,calm,0
+orange,6224,70,20,dust storm,0
+orange,6225,70,19,windy,0
+teal,6224,111,107,dust storm,4
+teal,6225,112,107,dust storm,3
+navy,6224,79,5,dust storm,2
+navy,6225,79,6,windy,2
