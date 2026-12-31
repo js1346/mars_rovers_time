@@ -7829,3 +7829,13 @@ teal,6036,114,104,calm,2
 navy,6034,81,-1,windy,3
 navy,6035,81,0,windy,0
 navy,6036,82,0,windy,2
+black,6037,60,159,calm,0
+black,6038,61,159,windy,0
+blue,6037,54,-47,windy,0
+blue,6038,54,-48,windy,1
+orange,6037,78,23,windy,0
+orange,6038,79,23,windy,0
+teal,6037,115,104,calm,4
+teal,6038,115,105,calm,2
+navy,6037,82,-1,windy,0
+navy,6038,83,-1,windy,3
