@@ -12264,3 +12264,13 @@ teal,6923,92,151,windy,2
 navy,6921,76,17,calm,0
 navy,6922,76,16,calm,3
 navy,6923,77,16,calm,0
+black,6924,38,166,windy,0
+black,6925,37,166,windy,2
+blue,6924,51,-67,windy,4
+blue,6925,50,-67,dust storm,4
+orange,6924,72,0,calm,0
+orange,6925,71,0,calm,2
+teal,6924,92,152,dust storm,0
+teal,6925,91,152,dust storm,0
+navy,6924,77,17,calm,0
+navy,6925,76,17,calm,0
