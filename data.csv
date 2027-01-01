@@ -14489,3 +14489,13 @@ teal,7368,55,125,calm,0
 navy,7366,36,16,windy,1
 navy,7367,36,15,calm,3
 navy,7368,35,15,windy,2
+black,7369,36,193,windy,0
+black,7370,37,193,windy,0
+blue,7369,66,-67,calm,0
+blue,7370,67,-67,calm,0
+orange,7369,80,-13,calm,0
+orange,7370,81,-13,windy,0
+teal,7369,55,124,calm,0
+teal,7370,56,124,calm,0
+navy,7369,35,16,windy,2
+navy,7370,36,16,calm,2
