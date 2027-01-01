@@ -12189,3 +12189,13 @@ teal,6908,96,152,dust storm,1
 navy,6906,77,21,windy,1
 navy,6907,77,20,windy,2
 navy,6908,76,20,windy,3
+black,6909,36,159,dust storm,0
+black,6910,35,159,dust storm,3
+blue,6909,51,-70,calm,3
+blue,6910,52,-70,calm,3
+orange,6909,74,-1,windy,2
+orange,6910,74,0,windy,2
+teal,6909,96,153,dust storm,1
+teal,6910,95,153,dust storm,0
+navy,6909,76,19,windy,0
+navy,6910,76,18,dust storm,1
