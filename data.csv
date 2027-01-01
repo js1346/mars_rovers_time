@@ -12174,3 +12174,18 @@ teal,6904,95,155,windy,3
 teal,6905,95,154,windy,0
 navy,6904,76,22,windy,2
 navy,6905,76,21,windy,2
+black,6906,37,161,windy,3
+black,6907,37,160,dust storm,0
+black,6908,37,159,dust storm,0
+blue,6906,48,-70,windy,0
+blue,6907,49,-70,windy,0
+blue,6908,50,-70,windy,0
+orange,6906,75,1,windy,3
+orange,6907,75,0,windy,2
+orange,6908,75,-1,windy,1
+teal,6906,95,153,dust storm,1
+teal,6907,95,152,dust storm,3
+teal,6908,96,152,dust storm,1
+navy,6906,77,21,windy,1
+navy,6907,77,20,windy,2
+navy,6908,76,20,windy,3
