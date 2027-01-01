@@ -13539,3 +13539,13 @@ teal,7177,80,137,windy,2
 teal,7178,80,136,windy,0
 navy,7177,56,33,calm,0
 navy,7178,56,34,calm,0
+black,7179,16,187,calm,0
+black,7180,17,187,calm,4
+blue,7179,72,-69,calm,0
+blue,7180,73,-69,calm,0
+orange,7179,74,1,calm,4
+orange,7180,75,1,windy,3
+teal,7179,80,135,windy,0
+teal,7180,79,135,windy,0
+navy,7179,55,34,calm,0
+navy,7180,55,35,calm,2
