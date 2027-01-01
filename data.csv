@@ -12064,3 +12064,13 @@ teal,6883,96,151,windy,3
 navy,6881,79,20,windy,0
 navy,6882,78,20,windy,3
 navy,6883,77,20,windy,1
+black,6884,43,165,dust storm,3
+black,6885,42,165,dust storm,4
+blue,6884,52,-70,windy,3
+blue,6885,53,-70,windy,1
+orange,6884,74,4,windy,3
+orange,6885,74,5,windy,0
+teal,6884,96,152,windy,4
+teal,6885,96,153,dust storm,1
+navy,6884,77,21,windy,3
+navy,6885,77,22,windy,2
