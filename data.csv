@@ -14264,3 +14264,13 @@ teal,7323,54,125,calm,0
 navy,7321,46,23,windy,0
 navy,7322,46,22,dust storm,2
 navy,7323,47,22,dust storm,3
+black,7324,25,195,calm,0
+black,7325,25,194,calm,0
+blue,7324,70,-60,windy,0
+blue,7325,69,-60,windy,2
+orange,7324,71,-3,windy,3
+orange,7325,72,-3,windy,0
+teal,7324,54,124,calm,0
+teal,7325,55,124,calm,2
+navy,7324,47,23,dust storm,2
+navy,7325,47,24,dust storm,1
