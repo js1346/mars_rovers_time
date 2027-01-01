@@ -12339,3 +12339,13 @@ teal,6937,91,152,calm,0
 teal,6938,91,153,windy,0
 navy,6937,81,14,calm,0
 navy,6938,80,14,calm,0
+black,6939,32,167,calm,0
+black,6940,32,166,calm,0
+blue,6939,51,-66,dust storm,2
+blue,6940,50,-66,dust storm,0
+orange,6939,74,1,calm,2
+orange,6940,73,1,calm,3
+teal,6939,92,153,windy,0
+teal,6940,92,152,windy,0
+navy,6939,80,13,calm,0
+navy,6940,81,13,calm,1
