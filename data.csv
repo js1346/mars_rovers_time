@@ -12714,3 +12714,13 @@ teal,7013,97,148,calm,0
 navy,7011,76,11,dust storm,0
 navy,7012,76,12,dust storm,3
 navy,7013,75,12,dust storm,0
+black,7014,30,166,calm,0
+black,7015,30,167,calm,0
+blue,7014,54,-50,dust storm,0
+blue,7015,54,-51,dust storm,0
+orange,7014,78,6,dust storm,0
+orange,7015,78,5,dust storm,1
+teal,7014,96,148,windy,3
+teal,7015,95,148,windy,3
+navy,7014,75,11,dust storm,4
+navy,7015,74,11,dust storm,2
