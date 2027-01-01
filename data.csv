@@ -13639,3 +13639,13 @@ teal,7198,82,130,windy,0
 navy,7196,52,36,calm,0
 navy,7197,52,35,calm,0
 navy,7198,52,34,windy,0
+black,7199,17,182,calm,0
+black,7200,17,181,calm,3
+blue,7199,70,-69,windy,2
+blue,7200,71,-69,windy,2
+orange,7199,68,-3,windy,0
+orange,7200,68,-2,windy,2
+teal,7199,81,130,windy,1
+teal,7200,80,130,windy,0
+navy,7199,52,33,windy,0
+navy,7200,53,33,calm,4
