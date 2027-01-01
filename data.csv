@@ -11654,3 +11654,13 @@ teal,6801,97,146,calm,2
 navy,6799,84,29,calm,0
 navy,6800,85,29,calm,1
 navy,6801,85,30,calm,1
+black,6802,48,166,calm,2
+black,6803,48,167,calm,0
+blue,6802,49,-63,dust storm,0
+blue,6803,49,-64,dust storm,0
+orange,6802,80,-6,calm,0
+orange,6803,80,-5,calm,2
+teal,6802,97,145,calm,0
+teal,6803,98,145,calm,0
+navy,6802,85,31,calm,2
+navy,6803,86,31,calm,4
