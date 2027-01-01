@@ -13614,3 +13614,13 @@ teal,7193,80,131,calm,4
 navy,7191,53,36,calm,1
 navy,7192,52,36,calm,0
 navy,7193,52,35,calm,0
+black,7194,21,181,windy,0
+black,7195,20,181,calm,0
+blue,7194,71,-71,windy,0
+blue,7195,71,-72,windy,1
+orange,7194,67,-1,calm,0
+orange,7195,67,-2,windy,0
+teal,7194,80,130,calm,2
+teal,7195,81,130,calm,4
+navy,7194,53,35,calm,0
+navy,7195,53,36,calm,1
