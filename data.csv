@@ -17264,3 +17264,13 @@ teal,7923,81,102,dust storm,3
 navy,7921,47,8,dust storm,0
 navy,7922,48,8,dust storm,1
 navy,7923,48,9,dust storm,3
+black,7924,82,206,dust storm,0
+black,7925,83,206,dust storm,4
+blue,7924,85,-65,windy,3
+blue,7925,85,-64,windy,2
+orange,7924,71,9,dust storm,2
+orange,7925,70,9,dust storm,0
+teal,7924,80,102,dust storm,3
+teal,7925,80,103,dust storm,0
+navy,7924,48,10,dust storm,1
+navy,7925,47,10,dust storm,0
