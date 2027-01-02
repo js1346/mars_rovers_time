@@ -17314,3 +17314,13 @@ teal,7933,83,104,dust storm,0
 navy,7931,44,9,dust storm,0
 navy,7932,43,9,dust storm,0
 navy,7933,43,8,dust storm,0
+black,7934,84,206,calm,3
+black,7935,83,206,windy,1
+blue,7934,88,-66,calm,1
+blue,7935,87,-66,calm,2
+orange,7934,71,9,dust storm,1
+orange,7935,71,8,dust storm,0
+teal,7934,84,104,dust storm,0
+teal,7935,84,103,dust storm,4
+navy,7934,42,8,dust storm,2
+navy,7935,42,9,dust storm,3
