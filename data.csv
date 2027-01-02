@@ -16864,3 +16864,13 @@ teal,7843,74,103,calm,1
 navy,7841,43,12,calm,3
 navy,7842,42,12,calm,0
 navy,7843,42,11,calm,4
+black,7844,88,208,calm,1
+black,7845,89,208,calm,0
+blue,7844,88,-66,calm,3
+blue,7845,88,-65,windy,2
+orange,7844,68,-2,calm,0
+orange,7845,68,-1,calm,0
+teal,7844,74,104,calm,0
+teal,7845,73,104,calm,1
+navy,7844,43,11,calm,0
+navy,7845,43,10,calm,3
