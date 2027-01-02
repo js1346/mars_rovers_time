@@ -15639,3 +15639,13 @@ teal,7598,61,103,windy,2
 navy,7596,39,21,calm,2
 navy,7597,38,21,calm,0
 navy,7598,38,20,calm,1
+black,7599,58,207,calm,0
+black,7600,58,208,calm,2
+blue,7599,80,-81,dust storm,0
+blue,7600,80,-82,windy,1
+orange,7599,65,-8,calm,0
+orange,7600,65,-9,windy,0
+teal,7599,62,103,windy,0
+teal,7600,62,104,windy,0
+navy,7599,38,19,calm,2
+navy,7600,39,19,calm,3
