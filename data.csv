@@ -16524,3 +16524,18 @@ teal,7774,81,109,windy,3
 teal,7775,81,108,windy,0
 navy,7774,34,28,windy,2
 navy,7775,34,27,windy,2
+black,7776,68,196,windy,2
+black,7777,69,196,windy,0
+black,7778,69,197,windy,1
+blue,7776,81,-75,calm,4
+blue,7777,81,-74,calm,0
+blue,7778,80,-74,calm,4
+orange,7776,67,-9,dust storm,4
+orange,7777,66,-9,dust storm,0
+orange,7778,66,-10,dust storm,1
+teal,7776,81,107,windy,0
+teal,7777,82,107,windy,2
+teal,7778,83,107,windy,2
+navy,7776,33,27,windy,4
+navy,7777,33,28,calm,1
+navy,7778,33,29,windy,0
