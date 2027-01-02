@@ -15414,3 +15414,13 @@ teal,7553,61,112,dust storm,3
 navy,7551,41,20,calm,0
 navy,7552,41,21,calm,3
 navy,7553,42,21,calm,2
+black,7554,45,201,calm,0
+black,7555,46,201,calm,0
+blue,7554,73,-75,windy,0
+blue,7555,73,-74,windy,0
+orange,7554,68,-14,calm,1
+orange,7555,68,-15,calm,0
+teal,7554,60,112,dust storm,0
+teal,7555,60,113,dust storm,2
+navy,7554,42,22,calm,0
+navy,7555,42,23,calm,3
