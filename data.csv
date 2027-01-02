@@ -15664,3 +15664,13 @@ teal,7603,61,102,calm,0
 navy,7601,39,20,calm,0
 navy,7602,38,20,calm,0
 navy,7603,38,19,calm,0
+black,7604,58,208,calm,3
+black,7605,58,207,calm,2
+blue,7604,82,-84,windy,2
+blue,7605,82,-85,windy,1
+orange,7604,67,-7,dust storm,0
+orange,7605,67,-8,windy,2
+teal,7604,62,102,calm,0
+teal,7605,62,101,calm,0
+navy,7604,39,19,calm,3
+navy,7605,40,19,windy,0
